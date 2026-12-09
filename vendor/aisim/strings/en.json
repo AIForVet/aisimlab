@@ -181,7 +181,9 @@
  "dp_test_pts": "Test data",
  "dp_title": "Data Preparation (EDA)",
  "dp_wrong_pts": "Wrong prediction",
+ "exitfullscreen": "Exit full screen",
  "filtername": "AI Simulations Viewer",
+ "fullscreen": "Full screen",
  "gd_awaiting_training": "Awaiting training...",
  "gd_badge": "Chapter 3.2",
  "gd_convex": "Convex (Single Minimum)",
@@ -429,5 +431,9 @@
  "rnn_unrolled_title": "The network unrolled in time (last steps)",
  "rnn_v": "Output weight v",
  "rnn_w": "Memory w",
- "rnn_weights": "Weights"
+ "rnn_weights": "Weights",
+ "theme_contrast": "high contrast",
+ "theme_dark": "dark",
+ "theme_light": "light",
+ "toggletheme": "Colour theme"
 }

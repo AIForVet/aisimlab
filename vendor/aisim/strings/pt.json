@@ -181,7 +181,9 @@
  "dp_test_pts": "Dados de teste",
  "dp_title": "Preparação de dados (EDA)",
  "dp_wrong_pts": "Previsão errada",
+ "exitfullscreen": "Sair do ecrã inteiro",
  "filtername": "Visualizador de simulações de IA",
+ "fullscreen": "Ecrã inteiro",
  "gd_awaiting_training": "À espera do treino...",
  "gd_badge": "Capítulo 3.2",
  "gd_convex": "Convexa (um único mínimo)",
@@ -429,5 +431,9 @@
  "rnn_unrolled_title": "A rede desdobrada no tempo (últimos passos)",
  "rnn_v": "Peso da saída v",
  "rnn_w": "Memória w",
- "rnn_weights": "Pesos"
+ "rnn_weights": "Pesos",
+ "theme_contrast": "alto contraste",
+ "theme_dark": "escuro",
+ "theme_light": "claro",
+ "toggletheme": "Tema de cores"
 }

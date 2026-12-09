@@ -181,7 +181,9 @@
  "dp_test_pts": "Testovacie dáta",
  "dp_title": "Príprava dát (EDA)",
  "dp_wrong_pts": "Nesprávna predpoveď",
+ "exitfullscreen": "Ukončiť celú obrazovku",
  "filtername": "Prehliadač AI simulácií",
+ "fullscreen": "Celá obrazovka",
  "gd_awaiting_training": "Čaká sa na trénovanie...",
  "gd_badge": "Kapitola 3.2",
  "gd_convex": "Konvexná (jedno minimum)",
@@ -429,5 +431,9 @@
  "rnn_unrolled_title": "Sieť rozvinutá v čase (posledné kroky)",
  "rnn_v": "Váha výstupu v",
  "rnn_w": "Pamäť w",
- "rnn_weights": "Váhy"
+ "rnn_weights": "Váhy",
+ "theme_contrast": "vysoký kontrast",
+ "theme_dark": "tmavá",
+ "theme_light": "svetlá",
+ "toggletheme": "Farebná téma"
 }

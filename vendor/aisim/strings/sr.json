@@ -181,7 +181,9 @@
  "dp_test_pts": "Test podaci",
  "dp_title": "Priprema podataka (EDA)",
  "dp_wrong_pts": "Pogrešno predviđanje",
+ "exitfullscreen": "Izađi iz celog ekrana",
  "filtername": "Pregledač AI simulacija",
+ "fullscreen": "Ceo ekran",
  "gd_awaiting_training": "Čeka na pokretanje...",
  "gd_badge": "Poglavlje 3.2",
  "gd_convex": "Konveksna (1 globalni minimum)",
@@ -429,5 +431,9 @@
  "rnn_unrolled_title": "Mreža razvijena kroz vreme (poslednji koraci)",
  "rnn_v": "Težina izlaza v",
  "rnn_w": "Memorija w",
- "rnn_weights": "Težine"
+ "rnn_weights": "Težine",
+ "theme_contrast": "visoki kontrast",
+ "theme_dark": "tamna",
+ "theme_light": "svetla",
+ "toggletheme": "Tema boja"
 }

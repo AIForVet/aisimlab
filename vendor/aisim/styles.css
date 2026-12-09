@@ -621,3 +621,40 @@
 .aisim-rnn [hidden] {
     display: none;
 }
+
+/* Full screen of the workspace (filter_aisim/fullscreen), when the browser cannot do it itself. */
+html.aisim-noscroll,
+html.aisim-noscroll body {
+    overflow: hidden;
+}
+
+.aisim-fullscreen {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    margin: 0;
+    overflow: auto;
+    background-color: var(--bs-body-bg, #fff);
+}
+
+.aisim-header .aisim-title {
+    margin-right: auto;
+}
+
+.aisim-fullscreen .aisim-container {
+    max-width: none;
+    min-height: 100%;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* Colour themes (filter_aisim/theme): dark and high contrast turn the colours of the workspace round. */
+[data-aisim][data-labtheme="vs-dark"] {
+    background-color: #fff;
+    filter: invert(0.92) hue-rotate(180deg);
+}
+
+[data-aisim][data-labtheme="hc-black"] {
+    background-color: #fff;
+    filter: invert(1) hue-rotate(180deg) contrast(1.5);
+}
